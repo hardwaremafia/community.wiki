@@ -10,3 +10,14 @@ List of resources that could help you improve your skills in various embedded do
 
 ## Firmware
 - ??
+
+## Platform Specific
+
+**Arduino**
+- ??
+
+**RaspberryPi**
+- ??
+
+**ESP32xx**
+- ??
