@@ -21,3 +21,8 @@ List of resources that could help you improve your skills in various embedded do
 
 **ESP32xx**
 - ??
+
+## Projects
+Learning by building projects.
+
+- ??
